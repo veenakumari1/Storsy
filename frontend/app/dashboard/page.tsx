@@ -309,9 +309,9 @@ export default function DashboardPage() {
               <div className="bg-white rounded-xl border border-[#e8e2dc]/90 p-4 sm:p-6 shadow-xs flex flex-col justify-between h-full">
                 <div>
                   <h3 className="text-sm font-bold text-[#14090b]">Revenue by Category</h3>
-                  <p className="text-xs text-[#6f6264] mb-4">Gross sales contribution by collection</p>
+                  <p className="text-xs text-[#6f6264] mb-3">Gross sales contribution by collection</p>
                 </div>
-                <div className="flex-1 flex items-center justify-center">
+                <div className="flex-1 flex flex-col justify-center">
                   <CategoryDonut data={data.category_distribution} />
                 </div>
               </div>
