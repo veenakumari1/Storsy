@@ -196,9 +196,9 @@ export default function ReportsPage() {
                       <tr key={r.id} className="hover:bg-[#faf8f5]/60 transition-colors">
                         <td className="px-6 py-3.5 font-bold text-[#14090b] flex items-center gap-2.5 align-middle">
                           {r.file_format === "pdf" ? (
-                            <FileText size={16} className="text-rose-600 flex-shrink-0" />
+                            <FileText size={16} className="text-[#7b1425] flex-shrink-0" />
                           ) : (
-                            <FileSpreadsheet size={16} className="text-emerald-600 flex-shrink-0" />
+                            <FileSpreadsheet size={16} className="text-[#7b1425] flex-shrink-0" />
                           )}
                           <span className="truncate max-w-xs">{r.title}</span>
                         </td>
@@ -207,8 +207,8 @@ export default function ReportsPage() {
                         </td>
                         <td className="px-4 py-3.5 text-[#6f6264] align-middle whitespace-nowrap">{formatDate(r.created_at)}</td>
                         <td className="px-4 py-3.5 align-middle whitespace-nowrap">
-                          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-50 text-emerald-700">
-                            <CheckCircle2 size={11} className="flex-shrink-0" />
+                          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[#f3ede7] text-[#5a4e50]">
+                            <CheckCircle2 size={11} className="flex-shrink-0 text-[#7b1425]" />
                             <span>Ready</span>
                           </span>
                         </td>

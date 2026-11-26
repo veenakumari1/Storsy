@@ -168,7 +168,7 @@ export default function AssistantPage() {
           </div>
 
           <div className="pt-3 border-t border-[#f3ede7] text-[11px] text-[#a89b99] flex items-center gap-1.5">
-            <ShieldCheck size={14} className="text-emerald-600" />
+            <ShieldCheck size={14} className="text-[#7b1425]" />
             <span>Store AI Assistant</span>
           </div>
         </div>
@@ -204,7 +204,7 @@ export default function AssistantPage() {
               >
                 <Plus size={15} />
               </button>
-              <span className="hidden sm:inline-flex px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-[10px] font-bold border border-emerald-200">
+              <span className="hidden sm:inline-flex px-2.5 py-0.5 rounded-full bg-[#FBF1F3] text-[#7b1425] text-[10px] font-bold border border-[#F6E1E5]">
                 Store data
               </span>
             </div>
@@ -285,7 +285,7 @@ export default function AssistantPage() {
                                   {tc.output_summary && (
                                     <div>
                                       <span className="text-[#a89b99]">Result: </span>
-                                      <span className="text-emerald-400">{tc.output_summary}</span>
+                                      <span className="text-[#d49aa4]">{tc.output_summary}</span>
                                     </div>
                                   )}
                                 </div>

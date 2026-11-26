@@ -161,7 +161,7 @@ export default function ForecastingPage() {
               <div className="bg-white p-5 rounded-xl border border-[#e8e2dc]/80 shadow-xs flex flex-col justify-between h-full">
                 <div>
                   <p className="text-xs font-semibold text-[#a89b99] uppercase tracking-wider truncate">Accuracy estimate</p>
-                  <p className="text-2xl font-bold text-emerald-600 mt-1 whitespace-nowrap">
+                  <p className="text-2xl font-bold text-[#7b1425] mt-1 whitespace-nowrap">
                     {forecast.confidence_level_pct}%
                   </p>
                 </div>
@@ -207,7 +207,7 @@ export default function ForecastingPage() {
           </>
         ) : (
           <div className="bg-white p-12 rounded-2xl border border-[#e8e2dc] text-center max-w-lg mx-auto">
-            <AlertCircle size={36} className="text-amber-500 mx-auto mb-3" />
+            <AlertCircle size={36} className="text-[#7b1425] mx-auto mb-3" />
             <h3 className="text-base font-bold text-[#14090b]">More sales data needed</h3>
             <p className="text-xs text-[#6f6264] mt-2 leading-relaxed">
               {forecast?.insufficient_data_reason || "Storsy needs at least 15 completed orders to generate an accurate forecast for your store."}

@@ -16,7 +16,7 @@ interface CategoryDonutProps {
   data: CategoryRevenue[];
 }
 
-const COLORS = ["#7b1425", "#06B6D4", "#8B5CF6", "#F59E0B", "#10B981"];
+const COLORS = ["#7b1425", "#A3243A", "#d49aa4", "#14090b", "#a89b99"];
 
 export const CategoryDonut: React.FC<CategoryDonutProps> = ({ data }) => {
   if (!data || data.length === 0) {
@@ -31,9 +31,9 @@ export const CategoryDonut: React.FC<CategoryDonutProps> = ({ data }) => {
     if (active && payload && payload.length) {
       const p = payload[0].payload;
       return (
-        <div className="bg-[#14090b] text-white p-2.5 rounded-lg shadow-lg text-xs">
+        <div className="bg-[#14090b] text-white p-2.5 rounded-lg shadow-lg text-xs space-y-1">
           <p className="font-semibold text-[#e8e2dc]">{p.category_name}</p>
-          <p className="font-bold text-[#C26679]">{formatCurrency(p.revenue)}</p>
+          <p className="font-bold text-[#F6E1E5]">{formatCurrency(p.revenue)}</p>
           <p className="text-[#a89b99]">{p.percentage}% of catalog sales</p>
         </div>
       );
@@ -42,15 +42,15 @@ export const CategoryDonut: React.FC<CategoryDonutProps> = ({ data }) => {
   };
 
   return (
-    <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-      <div className="w-48 h-48 flex-shrink-0">
+    <div className="flex flex-col sm:flex-row items-center justify-between gap-6 w-full">
+      <div className="w-44 h-44 sm:w-48 sm:h-48 flex-shrink-0">
         <ResponsiveContainer width="100%" height="100%">
           <PieChart>
             <Tooltip content={<CustomTooltip />} />
             <Pie
               data={data}
               innerRadius={48}
-              outerRadius={72}
+              outerRadius={70}
               paddingAngle={3}
               dataKey="revenue"
             >
@@ -62,21 +62,24 @@ export const CategoryDonut: React.FC<CategoryDonutProps> = ({ data }) => {
         </ResponsiveContainer>
       </div>
 
-      <div className="flex-1 w-full space-y-2">
+      <div className="flex-1 w-full space-y-2 min-w-0">
         {data.map((cat, idx) => (
-          <div key={cat.category_name} className="flex items-center justify-between text-xs">
-            <div className="flex items-center gap-2">
+          <div
+            key={cat.category_name}
+            className="flex items-center justify-between gap-3 text-xs w-full py-1 border-b border-[#f3ede7]/60 last:border-b-0"
+          >
+            <div className="flex items-center gap-2 min-w-0 flex-1">
               <span
-                className="w-2.5 h-2.5 rounded-full"
+                className="w-2.5 h-2.5 rounded-full flex-shrink-0"
                 style={{ backgroundColor: COLORS[idx % COLORS.length] }}
               />
-              <span className="font-medium text-[#3b2f31] truncate max-w-[120px]">
+              <span className="font-medium text-[#2a1b1e] truncate" title={cat.category_name}>
                 {cat.category_name}
               </span>
             </div>
-            <div className="text-right">
+            <div className="flex items-baseline gap-1.5 flex-shrink-0 text-right tabular-nums">
               <span className="font-bold text-[#14090b]">{formatCurrency(cat.revenue)}</span>
-              <span className="ml-1.5 text-[#a89b99] font-medium">({cat.percentage}%)</span>
+              <span className="text-[#a89b99] font-medium text-[11px]">({cat.percentage}%)</span>
             </div>
           </div>
         ))}

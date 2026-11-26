@@ -63,28 +63,28 @@ export default function CustomersPage() {
     switch (seg) {
       case "high_value":
         return (
-          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-amber-50 text-amber-700 border border-amber-200">
-            <Crown size={12} className="text-amber-500" />
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-[#FBF1F3] text-[#7b1425] border border-[#F6E1E5]">
+            <Crown size={12} className="text-[#7b1425]" />
             <span>Top customer</span>
           </span>
         );
       case "returning":
         return (
-          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-[#FBF1F3] text-[#620F1E] border border-[#EBC3CB]">
-            <UserCheck size={12} className="text-[#A3243A]" />
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-[#FBF1F3] text-[#7b1425] border border-[#F6E1E5]">
+            <UserCheck size={12} className="text-[#7b1425]" />
             <span>Returning</span>
           </span>
         );
       case "at_risk":
         return (
-          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-rose-50 text-rose-700 border border-rose-200">
-            <ShieldAlert size={12} className="text-rose-500" />
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-[#7b1425] text-white">
+            <ShieldAlert size={12} className="text-white" />
             <span>Needs attention</span>
           </span>
         );
       case "new":
         return (
-          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-[#F6E1E5] text-[#620F1E] border border-[#F6E1E5]">
             <span>New</span>
           </span>
         );
@@ -157,9 +157,9 @@ export default function CustomersPage() {
                   <div className="bg-white p-5 rounded-xl border border-[#e8e2dc]/80 shadow-xs flex flex-col justify-between h-full">
                     <div>
                       <p className="text-xs font-semibold text-[#a89b99] uppercase tracking-wider truncate">Repeat Customer Rate</p>
-                      <p className="text-2xl font-bold text-emerald-600 mt-1 whitespace-nowrap">{repeatRate}%</p>
+                      <p className="text-2xl font-bold text-[#7b1425] mt-1 whitespace-nowrap">{repeatRate}%</p>
                     </div>
-                    <p className="text-xs text-emerald-700 font-medium mt-2 truncate">Customers who bought more than once</p>
+                    <p className="text-xs text-[#5a4e50] font-medium mt-2 truncate">Customers who bought more than once</p>
                   </div>
 
                   <div className="bg-white p-5 rounded-xl border border-[#e8e2dc]/80 shadow-xs flex flex-col justify-between h-full">
@@ -172,16 +172,16 @@ export default function CustomersPage() {
                 </div>
 
                 {/* AI Customer Tips */}
-                <div className="p-5 rounded-xl bg-gradient-to-r from-purple-50/70 via-[#FBF1F3]/40 to-white border border-purple-200/80 shadow-xs">
-                  <div className="flex items-center gap-2 text-purple-900 font-bold text-sm mb-2">
-                    <Sparkles size={16} className="text-purple-600" />
+                <div className="p-5 rounded-xl bg-gradient-to-r from-[#FBF1F3]/70 via-[#FBF1F3]/40 to-white border border-[#EBC3CB]/80 shadow-xs">
+                  <div className="flex items-center gap-2 text-[#380911] font-bold text-sm mb-2">
+                    <Sparkles size={16} className="text-[#7b1425]" />
                     <span>Customer tips</span>
                   </div>
                   <div className="space-y-2 mt-2">
                     {recommendations.length > 0 ? (
                       recommendations.map((rec: string, idx: number) => (
                         <div key={idx} className="flex items-start gap-2 text-xs text-[#3b2f31]">
-                          <CheckCircle2 size={14} className="text-purple-600 mt-0.5 flex-shrink-0" />
+                          <CheckCircle2 size={14} className="text-[#7b1425] mt-0.5 flex-shrink-0" />
                           <span>{rec}</span>
                         </div>
                       ))

@@ -179,11 +179,11 @@ export default function WinBackPage() {
           </div>
 
           <div className="p-4 bg-white rounded-2xl border border-[#e8e2dc] shadow-2xs">
-            <span className="text-[11px] font-semibold text-amber-700 block flex items-center gap-1">
-              <span className="w-2 h-2 rounded-full bg-amber-600" />
+            <span className="text-[11px] font-semibold text-[#A3243A] block flex items-center gap-1">
+              <span className="w-2 h-2 rounded-full bg-[#A3243A]" />
               Medium Risk
             </span>
-            <p className="text-2xl font-bold text-amber-700 mt-1">{data?.medium_risk_count ?? 0}</p>
+            <p className="text-2xl font-bold text-[#A3243A] mt-1">{data?.medium_risk_count ?? 0}</p>
             <span className="text-[10px] text-[#8a7c7e] mt-0.5 block">Moderate lapse period</span>
           </div>
 
@@ -268,16 +268,16 @@ export default function WinBackPage() {
                             className={cn(
                               "px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider inline-flex items-center gap-1",
                               isHigh
-                                ? "bg-[#FBF1F3] text-[#7b1425] border border-[#EBC3CB]"
+                                ? "bg-[#7b1425] text-white"
                                 : isMed
-                                ? "bg-amber-50 text-amber-800 border border-amber-200"
-                                : "bg-slate-100 text-slate-700 border border-slate-200"
+                                ? "bg-[#F6E1E5] text-[#620F1E] border border-[#EBC3CB]"
+                                : "bg-[#f3ede7] text-[#5a4e50] border border-[#e8e2dc]"
                             )}
                           >
                             <span
                               className={cn(
                                 "w-1.5 h-1.5 rounded-full",
-                                isHigh ? "bg-[#7b1425]" : isMed ? "bg-amber-600" : "bg-slate-500"
+                                isHigh ? "bg-white" : isMed ? "bg-[#A3243A]" : "bg-[#a89b99]"
                               )}
                             />
                             {cust.risk_level} Risk
@@ -386,7 +386,7 @@ export default function WinBackPage() {
                                 ) || "#"}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="px-2.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-bold inline-flex items-center gap-1 transition-colors shadow-2xs"
+                                className="px-2.5 py-1.5 rounded-lg bg-[#7b1425] hover:bg-[#620F1E] text-white text-[11px] font-bold inline-flex items-center gap-1 transition-colors shadow-2xs"
                                 title="Open WhatsApp chat"
                               >
                                 <Send size={11} />
@@ -398,7 +398,7 @@ export default function WinBackPage() {
                                   setEditingWhatsappId(cust.id);
                                   setWhatsappInput(cust.phone || "+92 ");
                                 }}
-                                className="px-2.5 py-1.5 rounded-lg bg-slate-100 text-slate-400 text-[11px] font-semibold cursor-pointer hover:bg-slate-200"
+                                className="px-2.5 py-1.5 rounded-lg bg-[#f3ede7] text-[#5a4e50] text-[11px] font-semibold cursor-pointer hover:bg-[#e8e2dc]"
                                 title="Add phone to enable WhatsApp"
                               >
                                 No WhatsApp
@@ -466,7 +466,7 @@ export default function WinBackPage() {
                   disabled={!generatedMessage}
                   className="px-3 py-2 rounded-lg border border-[#e8e2dc] bg-white hover:bg-[#faf8f5] text-xs font-semibold text-[#14090b] inline-flex items-center gap-1.5"
                 >
-                  {copiedMessage ? <Check size={13} className="text-emerald-600" /> : <Copy size={13} />}
+                  {copiedMessage ? <Check size={13} className="text-[#7b1425]" /> : <Copy size={13} />}
                   <span>{copiedMessage ? "Copied!" : "Copy text"}</span>
                 </button>
 
@@ -483,7 +483,7 @@ export default function WinBackPage() {
                       href={getWaLink(activeMessageCustomer.whatsapp, generatedMessage) || "#"}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold inline-flex items-center gap-1.5 shadow-sm"
+                      className="px-4 py-2 rounded-lg bg-[#7b1425] hover:bg-[#620F1E] text-white text-xs font-bold inline-flex items-center gap-1.5 shadow-sm"
                     >
                       <Send size={13} />
                       <span>Send on WhatsApp</span>

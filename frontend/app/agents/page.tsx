@@ -192,14 +192,14 @@ export default function AgentsTeamPage() {
 
         {/* Error Notice */}
         {error && (
-          <div className="p-4 rounded-xl bg-red-50 border border-red-200 text-red-900 text-xs flex items-center justify-between">
+          <div className="p-4 rounded-xl bg-[#FBF1F3] border-l-4 border-l-[#7b1425] border border-[#e8e2dc] text-[#620F1E] text-xs flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <AlertCircle size={16} className="text-red-600 flex-shrink-0" />
+              <AlertCircle size={16} className="text-[#7b1425] flex-shrink-0" />
               <span>{error}</span>
             </div>
             <button
               onClick={() => loadHistory(true)}
-              className="text-xs font-bold underline hover:text-red-700 ml-2"
+              className="text-xs font-bold underline hover:text-[#7b1425] ml-2"
             >
               Retry
             </button>
@@ -245,7 +245,7 @@ export default function AgentsTeamPage() {
                         <p className="text-[10px] text-[#8a7c7e]">Revenue & Product Velocity</p>
                       </div>
                     </div>
-                    <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200">
+                    <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[#f3ede7] text-[#5a4e50] border border-[#e8e2dc]">
                       96% Conf.
                     </span>
                   </div>
@@ -307,7 +307,7 @@ export default function AgentsTeamPage() {
                         <p className="text-[10px] text-[#8a7c7e]">Stock Health & Safety Buffers</p>
                       </div>
                     </div>
-                    <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200">
+                    <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[#f3ede7] text-[#5a4e50] border border-[#e8e2dc]">
                       94% Conf.
                     </span>
                   </div>
@@ -334,7 +334,7 @@ export default function AgentsTeamPage() {
                       </div>
                       <div className="p-2 bg-[#faf8f5] rounded-lg border border-[#f0eae4]">
                         <p className="text-[10px] text-[#8a7c7e]">Out of Stock</p>
-                        <p className="text-xs font-bold text-red-600">
+                        <p className="text-xs font-bold text-[#7b1425]">
                           {inventoryFinding?.metrics?.out_of_stock_count ?? 0}
                         </p>
                       </div>
@@ -369,7 +369,7 @@ export default function AgentsTeamPage() {
                         <p className="text-[10px] text-[#8a7c7e]">Customer Cohorts & Retention</p>
                       </div>
                     </div>
-                    <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200">
+                    <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[#f3ede7] text-[#5a4e50] border border-[#e8e2dc]">
                       92% Conf.
                     </span>
                   </div>
@@ -390,7 +390,7 @@ export default function AgentsTeamPage() {
                       </div>
                       <div className="p-2 bg-[#faf8f5] rounded-lg border border-[#f0eae4]">
                         <p className="text-[10px] text-[#8a7c7e]">Repeat Rate</p>
-                        <p className="text-xs font-bold text-emerald-700">
+                        <p className="text-xs font-bold text-[#14090b]">
                           {marketingFinding?.metrics?.repeat_rate_pct ?? 0}%
                         </p>
                       </div>
@@ -510,7 +510,7 @@ export default function AgentsTeamPage() {
                           <span className="text-[10px] text-[#8a7c7e] uppercase font-bold block">
                             Expected Impact
                           </span>
-                          <span className="text-xs font-semibold text-emerald-700">
+                          <span className="text-xs font-semibold text-[#7b1425]">
                             {act.expected_impact}
                           </span>
                         </div>

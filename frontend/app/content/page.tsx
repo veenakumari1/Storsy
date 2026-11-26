@@ -240,8 +240,8 @@ export default function ContentGeneratorPage() {
 
         {/* Error Notice */}
         {error && (
-          <div className="p-4 rounded-xl bg-red-50 border border-red-200 text-red-900 text-xs flex items-center gap-2">
-            <AlertCircle size={16} className="text-red-600 flex-shrink-0" />
+          <div className="p-4 rounded-xl bg-[#FBF1F3] border-l-4 border-l-[#7b1425] border border-[#e8e2dc] text-[#620F1E] text-xs flex items-center gap-2">
+            <AlertCircle size={16} className="text-[#7b1425] flex-shrink-0" />
             <span>{error}</span>
           </div>
         )}
@@ -321,7 +321,7 @@ export default function ContentGeneratorPage() {
                         className={cn(
                           "w-full h-9 rounded-lg border text-xs font-bold transition-all inline-flex items-center justify-center gap-1.5",
                           isCopied
-                            ? "bg-emerald-600 text-white border-emerald-600"
+                            ? "bg-[#7b1425] text-white border-[#7b1425]"
                             : "border-[#e8e2dc] bg-white hover:bg-[#faf8f5] text-[#14090b]"
                         )}
                       >

@@ -20,6 +20,23 @@ export function formatCurrency(amount: number | string | null | undefined): stri
   }
 }
 
+export function formatCompactCurrency(val: number | string | null | undefined): string {
+  if (val === null || val === undefined) return "Rs 0";
+  const num = typeof val === "number" ? val : parseFloat(String(val).replace(/[^0-9.-]+/g, ""));
+  if (isNaN(num)) return "Rs 0";
+  const abs = Math.abs(num);
+  const sign = num < 0 ? "-" : "";
+  if (abs >= 1_000_000) {
+    const formatted = (abs / 1_000_000).toFixed(abs % 1_000_000 === 0 ? 0 : 1);
+    return `${sign}Rs ${formatted}M`;
+  }
+  if (abs >= 1_000) {
+    const formatted = (abs / 1_000).toFixed(abs % 1_000 === 0 ? 0 : 1);
+    return `${sign}Rs ${formatted}k`;
+  }
+  return `${sign}Rs ${Math.round(abs)}`;
+}
+
 export function formatNumber(val: number | null | undefined): string {
   if (val === null || val === undefined || isNaN(val)) return "0";
   return new Intl.NumberFormat("en-US").format(val);

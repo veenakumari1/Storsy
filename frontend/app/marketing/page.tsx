@@ -112,7 +112,7 @@ export default function MarketingAdvisorPage() {
                         <p className="text-xs font-semibold text-[#14090b] mt-0.5">{camp.offer_summary}</p>
                       </div>
 
-                      <div className="mt-3 text-xs font-medium text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-lg border border-emerald-100">
+                      <div className="mt-3 text-xs font-medium text-[#620F1E] bg-[#FBF1F3] px-3 py-1.5 rounded-lg border border-[#F6E1E5]">
                         <span className="font-bold">Expected result: </span>
                         <span>{camp.expected_impact}</span>
                       </div>
@@ -143,7 +143,7 @@ export default function MarketingAdvisorPage() {
               <div className="bg-white rounded-2xl border border-[#e8e2dc]/90 p-6 shadow-xs flex flex-col justify-between h-full">
                 <div>
                   <div className="flex items-center gap-2 mb-4">
-                    <div className="w-7 h-7 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center flex-shrink-0">
+                    <div className="w-7 h-7 rounded-lg bg-[#FBF1F3] text-[#7b1425] flex items-center justify-center flex-shrink-0">
                       <Zap size={16} />
                     </div>
                     <div>

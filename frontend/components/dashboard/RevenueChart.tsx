@@ -10,7 +10,7 @@ import {
   Tooltip,
   ResponsiveContainer,
 } from "recharts";
-import { formatCurrency } from "@/lib/utils";
+import { formatCurrency, formatCompactCurrency } from "@/lib/utils";
 
 interface TimelinePoint {
   date: string;
@@ -44,13 +44,13 @@ export const RevenueChart: React.FC<RevenueChartProps> = ({ data }) => {
     };
   });
 
-  const CustomTooltip = ({ active, payload, label }: any) => {
+  const CustomTooltip = ({ active, payload }: any) => {
     if (active && payload && payload.length) {
       const p = payload[0].payload;
       return (
         <div className="bg-[#14090b] text-white p-3 rounded-lg shadow-lg text-xs space-y-1">
           <p className="font-semibold text-[#d4c9c2]">{p.date}</p>
-          <p className="text-sm font-bold text-[#C26679]">
+          <p className="text-sm font-bold text-[#F6E1E5]">
             Revenue: {formatCurrency(p.revenue)}
           </p>
           <p className="text-[#d4c9c2]">Orders: {p.orders}</p>
@@ -64,26 +64,29 @@ export const RevenueChart: React.FC<RevenueChartProps> = ({ data }) => {
   return (
     <div className="w-full h-72">
       <ResponsiveContainer width="100%" height="100%">
-        <AreaChart data={formattedData} margin={{ top: 10, right: 10, left: -20, bottom: 0 }}>
+        <AreaChart data={formattedData} margin={{ top: 10, right: 16, left: 4, bottom: 4 }}>
           <defs>
             <linearGradient id="revenueGradient" x1="0" y1="0" x2="0" y2="1">
               <stop offset="5%" stopColor="#7b1425" stopOpacity={0.25} />
               <stop offset="95%" stopColor="#7b1425" stopOpacity={0.0} />
             </linearGradient>
           </defs>
-          <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#F1F5F9" />
+          <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#f3ede7" />
           <XAxis
             dataKey="displayDate"
-            tick={{ fontSize: 11, fill: "#94A3B8" }}
-            axisLine={{ stroke: "#E2E8F0" }}
+            tick={{ fontSize: 11, fill: "#a89b99" }}
+            axisLine={{ stroke: "#e8e2dc" }}
             tickLine={false}
             dy={8}
+            minTickGap={24}
+            interval="preserveStartEnd"
           />
           <YAxis
-            tick={{ fontSize: 11, fill: "#94A3B8" }}
+            width={60}
+            tick={{ fontSize: 11, fill: "#a89b99" }}
             axisLine={false}
             tickLine={false}
-            tickFormatter={(val) => formatCurrency(val)}
+            tickFormatter={(val) => formatCompactCurrency(val)}
           />
           <Tooltip content={<CustomTooltip />} />
           <Area

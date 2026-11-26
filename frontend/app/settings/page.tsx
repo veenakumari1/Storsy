@@ -46,8 +46,8 @@ export default function SettingsPage() {
         </div>
 
         {saved && (
-          <div className="p-3 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs flex items-center gap-2">
-            <CheckCircle2 size={16} />
+          <div className="p-3 rounded-lg bg-[#FBF1F3] border border-[#7b1425]/20 text-[#7b1425] text-xs flex items-center gap-2">
+            <CheckCircle2 size={16} className="text-[#7b1425]" />
             <span>Settings saved successfully.</span>
           </div>
         )}

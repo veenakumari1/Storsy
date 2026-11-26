@@ -28,19 +28,8 @@ export const AiInsightsPanel: React.FC<AiInsightsPanelProps> = ({ insights }) =>
     );
   }
 
-  const getCategoryBadge = (cat: string) => {
-    switch (cat.toLowerCase()) {
-      case "sales":
-        return "bg-[#F6E1E5] text-[#4D0C18] border-[#EBC3CB]";
-      case "products":
-        return "bg-amber-100 text-amber-800 border-amber-200";
-      case "customers":
-        return "bg-purple-100 text-purple-800 border-purple-200";
-      case "marketing":
-        return "bg-emerald-100 text-emerald-800 border-emerald-200";
-      default:
-        return "bg-[#f3ede7] text-[#2a1b1e] border-[#e8e2dc]";
-    }
+  const getCategoryBadge = (_cat: string) => {
+    return "bg-[#FBF1F3] text-[#7b1425] border-[#F6E1E5]";
   };
 
   return (
@@ -55,8 +44,8 @@ export const AiInsightsPanel: React.FC<AiInsightsPanelProps> = ({ insights }) =>
             <p className="text-xs text-[#6f6264]">Suggestions based on your store data</p>
           </div>
         </div>
-        <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#f3ede7] text-[11px] font-semibold text-[#3b2f31]">
-          <ShieldCheck size={13} className="text-emerald-600" />
+        <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#f3ede7] text-[11px] font-semibold text-[#5a4e50]">
+          <ShieldCheck size={13} className="text-[#7b1425]" />
           <span>Store data</span>
         </div>
       </div>

@@ -48,8 +48,8 @@ export default function RegisterPage() {
       <div className="mt-8 sm:mx-auto sm:w-full sm:max-w-md px-4 sm:px-0">
         <div className="bg-white py-8 px-6 sm:px-8 rounded-2xl border border-[#e8e2dc]/90 shadow-sm space-y-6">
           {error && (
-            <div className="p-3 rounded-lg bg-rose-50 border border-rose-200 flex items-center gap-2 text-rose-700 text-xs">
-              <AlertCircle size={16} className="flex-shrink-0" />
+            <div className="p-3 rounded-lg bg-[#FBF1F3] border-l-4 border-l-[#7b1425] border border-[#e8e2dc] flex items-center gap-2 text-[#620F1E] text-xs">
+              <AlertCircle size={16} className="flex-shrink-0 text-[#7b1425]" />
               <span>{error}</span>
             </div>
           )}

@@ -158,14 +158,14 @@ export default function DashboardPage() {
         )}
 
         {seedError && (
-          <div className="p-4 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs flex items-center justify-between shadow-2xs">
+          <div className="p-4 rounded-xl bg-[#FBF1F3] border-l-4 border-l-[#7b1425] border border-[#e8e2dc] text-[#620F1E] text-xs flex items-center justify-between shadow-2xs">
             <div className="flex items-center gap-2.5">
-              <AlertCircle size={16} className="text-amber-700 flex-shrink-0" />
+              <AlertCircle size={16} className="text-[#7b1425] flex-shrink-0" />
               <span className="font-medium">{seedError}</span>
             </div>
             <button
               onClick={() => setSeedError(null)}
-              className="text-amber-800/70 hover:text-amber-900 text-xs font-semibold ml-3 cursor-pointer"
+              className="text-[#7b1425] hover:text-[#14090b] text-xs font-semibold ml-3 cursor-pointer"
             >
               Dismiss
             </button>
@@ -212,17 +212,17 @@ export default function DashboardPage() {
         )}
 
         {error && (
-          <div className="p-4 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs flex items-center justify-between">
+          <div className="p-4 rounded-xl bg-[#FBF1F3] border-l-4 border-l-[#7b1425] border border-[#e8e2dc] text-[#620F1E] text-xs flex items-center justify-between">
             <span>{error}</span>
-            <button onClick={() => loadDashboard(true)} className="font-bold underline ml-2 hover:text-rose-900">Try again</button>
+            <button onClick={() => loadDashboard(true)} className="font-bold underline ml-2 hover:text-[#14090b]">Try again</button>
           </div>
         )}
 
         {loading && !data ? (
           <div className="space-y-6 animate-pulse">
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-4">
+            <div className="grid grid-cols-2 md:grid-cols-3 2xl:grid-cols-6 gap-4">
               {[...Array(6)].map((_, i) => (
-                <div key={i} className="bg-white rounded-xl border border-[#e8e2dc]/80 p-5 h-28 flex flex-col justify-between">
+                <div key={i} className="bg-white rounded-xl border border-[#e8e2dc]/80 p-5 h-36 flex flex-col justify-between">
                   <div className="h-3 w-20 bg-[#f3ede7] rounded" />
                   <div className="h-7 w-24 bg-[#f3ede7] rounded" />
                   <div className="h-3 w-16 bg-[#f3ede7] rounded" />
@@ -235,8 +235,8 @@ export default function DashboardPage() {
           </div>
         ) : data ? (
           <>
-            {/* KPI Cards Grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-4">
+            {/* KPI Cards Grid - 2 cols on mobile, 3 on tablet/laptop, 6 on 2xl */}
+            <div className="grid grid-cols-2 md:grid-cols-3 2xl:grid-cols-6 gap-4">
               <KpiCard
                 title={data.kpis.total_revenue.title}
                 value={formatCurrency(data.kpis.total_revenue.numeric_value ?? data.kpis.total_revenue.value)}

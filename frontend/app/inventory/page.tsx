@@ -117,7 +117,7 @@ export default function InventoryAlertsPage() {
               className="h-10 px-3.5 rounded-lg border border-[#e8e2dc] bg-white hover:bg-[#faf8f5] text-xs font-semibold text-[#14090b] inline-flex items-center gap-1.5 transition-colors shadow-2xs"
               title="Broadcast real-time alert check"
             >
-              <BellRing size={14} className={notifTriggered ? "text-emerald-600 animate-bounce" : "text-[#7b1425]"} />
+              <BellRing size={14} className="text-[#7b1425]" />
               <span>{notifTriggered ? "Alerts Synced!" : "Run Safety Check"}</span>
             </button>
 
@@ -141,11 +141,11 @@ export default function InventoryAlertsPage() {
           </div>
 
           <div className="p-4 bg-white rounded-2xl border border-[#e8e2dc] shadow-2xs">
-            <span className="text-[11px] font-semibold text-red-700 block flex items-center gap-1">
-              <span className="w-2 h-2 rounded-full bg-red-600" />
+            <span className="text-[11px] font-semibold text-[#7b1425] block flex items-center gap-1">
+              <span className="w-2 h-2 rounded-full bg-[#7b1425]" />
               Out of Stock
             </span>
-            <p className="text-2xl font-bold text-red-700 mt-1">{data?.out_of_stock_count ?? 0}</p>
+            <p className="text-2xl font-bold text-[#7b1425] mt-1">{data?.out_of_stock_count ?? 0}</p>
             <span className="text-[10px] text-[#8a7c7e] mt-0.5 block">0 units remaining</span>
           </div>
 
@@ -159,11 +159,11 @@ export default function InventoryAlertsPage() {
           </div>
 
           <div className="p-4 bg-white rounded-2xl border border-[#e8e2dc] shadow-2xs">
-            <span className="text-[11px] font-semibold text-emerald-700 block flex items-center gap-1">
-              <span className="w-2 h-2 rounded-full bg-emerald-600" />
+            <span className="text-[11px] font-semibold text-[#5a4e50] block flex items-center gap-1">
+              <span className="w-2 h-2 rounded-full bg-[#a89b99]" />
               Healthy Buffer
             </span>
-            <p className="text-2xl font-bold text-emerald-700 mt-1">{data?.healthy_count ?? 0}</p>
+            <p className="text-2xl font-bold text-[#14090b] mt-1">{data?.healthy_count ?? 0}</p>
             <span className="text-[10px] text-[#8a7c7e] mt-0.5 block">Safe inventory levels</span>
           </div>
 
@@ -265,16 +265,16 @@ export default function InventoryAlertsPage() {
                             className={cn(
                               "px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider inline-flex items-center gap-1.5",
                               isOOS
-                                ? "bg-red-50 text-red-700 border border-red-200"
+                                ? "bg-[#7b1425] text-white"
                                 : isLow
-                                ? "bg-[#FBF1F3] text-[#7b1425] border border-[#EBC3CB]"
-                                : "bg-emerald-50 text-emerald-700 border border-emerald-200"
+                                ? "bg-[#F6E1E5] text-[#620F1E] border border-[#EBC3CB]"
+                                : "bg-[#f3ede7] text-[#5a4e50] border border-[#e8e2dc]"
                             )}
                           >
                             <span
                               className={cn(
                                 "w-1.5 h-1.5 rounded-full",
-                                isOOS ? "bg-red-600" : isLow ? "bg-[#7b1425]" : "bg-emerald-600"
+                                isOOS ? "bg-white" : isLow ? "bg-[#A3243A]" : "bg-[#a89b99]"
                               )}
                             />
                             {item.status}
@@ -286,7 +286,7 @@ export default function InventoryAlertsPage() {
                           <span
                             className={cn(
                               "font-bold text-sm",
-                              isOOS ? "text-red-600" : isLow ? "text-[#7b1425]" : "text-[#14090b]"
+                              isOOS ? "text-[#7b1425]" : isLow ? "text-[#7b1425]" : "text-[#14090b]"
                             )}
                           >
                             {item.inventory_quantity}
@@ -348,13 +348,13 @@ export default function InventoryAlertsPage() {
                         {/* Days Left */}
                         <td className="py-3 px-4">
                           {isOOS ? (
-                            <span className="text-red-600 font-bold">Depleted</span>
+                            <span className="text-[#7b1425] font-bold">Depleted</span>
                           ) : item.days_left && item.days_left <= 7 ? (
                             <span className="text-[#7b1425] font-bold">{item.days_left} days left</span>
                           ) : item.days_left && item.days_left < 99 ? (
                             <span className="text-[#14090b] font-medium">{item.days_left} days left</span>
                           ) : (
-                            <span className="text-emerald-700 font-medium">Safe buffer</span>
+                            <span className="text-[#5a4e50] font-medium">Safe buffer</span>
                           )}
                         </td>
 

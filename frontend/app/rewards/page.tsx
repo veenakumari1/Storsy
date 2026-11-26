@@ -342,7 +342,7 @@ export default function RewardsPage() {
                 <div>
                   <div className="flex items-center justify-between">
                     <p className="text-xs font-semibold text-[#a89b99] uppercase tracking-wider">Streak</p>
-                    <div className="p-1.5 rounded-lg bg-amber-50 text-amber-600 flex-shrink-0">
+                    <div className="p-1.5 rounded-lg bg-[#FBF1F3] text-[#7b1425] flex-shrink-0">
                       <Flame size={16} />
                     </div>
                   </div>
@@ -353,7 +353,7 @@ export default function RewardsPage() {
                     Days in a row checking your store
                   </p>
                 </div>
-                <div className="pt-3 border-t border-[#f3ede7] flex items-center gap-1.5 text-xs text-amber-700 font-medium">
+                <div className="pt-3 border-t border-[#f3ede7] flex items-center gap-1.5 text-xs text-[#7b1425] font-medium">
                   <span>Current streak: Active</span>
                 </div>
               </div>
@@ -414,7 +414,7 @@ export default function RewardsPage() {
                               <span className="text-xs font-bold text-[#14090b]">{task.title}</span>
                               <span
                                 style={mono}
-                                className="px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700 text-[10px] font-bold"
+                                className="px-1.5 py-0.5 rounded bg-[#FBF1F3] text-[#7b1425] text-[10px] font-bold"
                               >
                                 +{task.points} PTS
                               </span>
@@ -439,7 +439,7 @@ export default function RewardsPage() {
                               disabled={claimed || isClaiming}
                               className={`h-8 inline-flex items-center gap-1.5 px-3 rounded-lg text-xs font-semibold transition-colors whitespace-nowrap ${
                                 claimed
-                                  ? "bg-emerald-100 text-emerald-800 cursor-default"
+                                  ? "bg-[#f3ede7] text-[#5a4e50] cursor-default"
                                   : "bg-[#7b1425] hover:bg-[#620F1E] text-white shadow-2xs disabled:opacity-50"
                               }`}
                             >
@@ -528,7 +528,7 @@ export default function RewardsPage() {
                               <span
                                 style={mono}
                                 className={`font-semibold ${
-                                  ach.is_unlocked ? "text-emerald-700" : "text-[#a89b99]"
+                                  ach.is_unlocked ? "text-[#7b1425]" : "text-[#a89b99]"
                                 }`}
                               >
                                 {ach.is_unlocked ? "✓ Unlocked" : "In Progress"}
@@ -570,7 +570,7 @@ export default function RewardsPage() {
                   <div className="p-4 sm:p-5 border-b border-[#f3ede7] flex items-center justify-between">
                     <div>
                       <div className="flex items-center gap-1.5">
-                        <Crown size={16} className="text-amber-600" />
+                        <Crown size={16} className="text-[#7b1425]" />
                         <h3 className="text-sm font-bold text-[#14090b]">Leaderboard</h3>
                       </div>
                       <p className="text-[11px] text-[#6f6264] mt-0.5">
@@ -579,7 +579,7 @@ export default function RewardsPage() {
                     </div>
                     <span
                       style={mono}
-                      className="px-2 py-0.5 rounded bg-amber-50 text-amber-800 text-[10px] font-bold"
+                      className="px-2 py-0.5 rounded bg-[#FBF1F3] text-[#7b1425] text-[10px] font-bold"
                     >
                       Top 25%
                     </span>
@@ -600,11 +600,11 @@ export default function RewardsPage() {
                             style={mono}
                             className={`w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold flex-shrink-0 ${
                               user.rank === 1
-                                ? "bg-amber-400 text-amber-950 shadow-2xs"
+                                ? "bg-[#7b1425] text-white shadow-2xs"
                                 : user.rank === 2
-                                ? "bg-slate-300 text-slate-800"
+                                ? "bg-[#A3243A] text-white"
                                 : user.rank === 3
-                                ? "bg-amber-700/20 text-amber-800"
+                                ? "bg-[#F6E1E5] text-[#620F1E]"
                                 : "bg-[#f3ede7] text-[#6f6264]"
                             }`}
                           >
@@ -664,7 +664,7 @@ export default function RewardsPage() {
                           </div>
                           <span
                             style={mono}
-                            className="font-bold text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded text-[11px] flex-shrink-0"
+                            className="font-bold text-[#7b1425] bg-[#FBF1F3] px-1.5 py-0.5 rounded text-[11px] flex-shrink-0"
                           >
                             +{act.points_earned}
                           </span>

@@ -71,28 +71,28 @@ export default function ProductsPage() {
     switch (status) {
       case "top_performer":
         return (
-          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-amber-50 text-amber-700 border border-amber-200">
-            <Flame size={12} className="text-amber-500" />
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-[#FBF1F3] text-[#7b1425] border border-[#F6E1E5]">
+            <Flame size={12} className="text-[#7b1425]" />
             <span>Top seller</span>
           </span>
         );
       case "declining":
         return (
-          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-rose-50 text-rose-700 border border-rose-200">
-            <AlertTriangle size={12} className="text-rose-500" />
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-[#F6E1E5] text-[#620F1E] border border-[#F6E1E5]">
+            <AlertTriangle size={12} className="text-[#620F1E]" />
             <span>Slowing down</span>
           </span>
         );
       case "opportunity":
         return (
-          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-purple-50 text-purple-700 border border-purple-200">
-            <Sparkles size={12} className="text-purple-500" />
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-[#FBF1F3] text-[#7b1425] border border-[#F6E1E5]">
+            <Sparkles size={12} className="text-[#7b1425]" />
             <span>High margin</span>
           </span>
         );
       default:
         return (
-          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-[#f3ede7] text-[#3b2f31]">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-[#f3ede7] text-[#5a4e50]">
             <span>Steady</span>
           </span>
         );
@@ -140,11 +140,11 @@ export default function ProductsPage() {
                 <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
                   {/* Left 2 cols: AI Product Tips & Inventory Highlights */}
                   <div className="lg:col-span-2 flex flex-col justify-between gap-4">
-                    <div className="p-4 sm:p-5 rounded-xl bg-amber-50/70 border border-amber-200 flex items-start gap-3.5 h-full">
-                      <Flame size={20} className="text-amber-600 mt-0.5 flex-shrink-0" />
+                    <div className="p-4 sm:p-5 rounded-xl bg-white border border-[#e8e2dc] flex items-start gap-3.5 h-full shadow-2xs">
+                      <Flame size={20} className="text-[#7b1425] mt-0.5 flex-shrink-0" />
                       <div>
-                        <p className="text-xs font-bold text-amber-950">Top Seller Activity</p>
-                        <p className="text-xs text-amber-900 mt-1 leading-relaxed">
+                        <p className="text-xs font-bold text-[#14090b]">Top Seller Activity</p>
+                        <p className="text-xs text-[#5a4e50] mt-1 leading-relaxed">
                           {topSeller
                             ? `${topSeller.title} leads catalog gross sales with ${formatCurrency(topSeller.revenue_generated || 0)} and ${topSeller.units_sold || 0} units sold.`
                             : "Track your bestselling catalog items and velocity trends here."}
@@ -152,11 +152,11 @@ export default function ProductsPage() {
                       </div>
                     </div>
 
-                    <div className="p-4 sm:p-5 rounded-xl bg-rose-50/70 border border-rose-200 flex items-start gap-3.5 h-full">
-                      <AlertTriangle size={20} className="text-rose-600 mt-0.5 flex-shrink-0" />
+                    <div className="p-4 sm:p-5 rounded-xl bg-[#FBF1F3] border-l-4 border-l-[#7b1425] border border-[#e8e2dc] flex items-start gap-3.5 h-full shadow-2xs">
+                      <AlertTriangle size={20} className="text-[#7b1425] mt-0.5 flex-shrink-0" />
                       <div>
-                        <p className="text-xs font-bold text-rose-950">Stock Alert Advisory</p>
-                        <p className="text-xs text-rose-900 mt-1 leading-relaxed">
+                        <p className="text-xs font-bold text-[#620F1E]">Stock Alert Advisory</p>
+                        <p className="text-xs text-[#620F1E] mt-1 leading-relaxed">
                           {lowStockCount > 0
                             ? `${lowStockCount} product${lowStockCount > 1 ? "s are" : " is"} running low on inventory (<= 5 units remaining: ${lowStockProducts.map(p => p.title).join(", ")}). Consider restocking soon.`
                             : "All catalog inventory levels are currently in a healthy range with no critical stockouts."}
@@ -317,7 +317,7 @@ export default function ProductsPage() {
                       </div>
                       <div className="p-3 rounded-xl bg-[#faf8f5] border border-[#f3ede7]">
                         <p className="text-[10px] uppercase font-bold text-[#a89b99]">Profit Margin</p>
-                        <p className="text-base font-bold text-emerald-600 mt-0.5">{selectedProduct.margin_pct}%</p>
+                        <p className="text-base font-bold text-[#7b1425] mt-0.5">{selectedProduct.margin_pct}%</p>
                       </div>
                       <div className="p-3 rounded-xl bg-[#faf8f5] border border-[#f3ede7]">
                         <p className="text-[10px] uppercase font-bold text-[#a89b99]">Units Sold</p>

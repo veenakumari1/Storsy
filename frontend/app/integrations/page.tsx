@@ -145,7 +145,7 @@ export default function IntegrationsPage() {
             {status && (
               <div className="p-5 rounded-2xl bg-white border border-[#e8e2dc]/90 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-4">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center flex-shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-[#FBF1F3] text-[#7b1425] flex items-center justify-center flex-shrink-0">
                     <Store size={22} />
                   </div>
                   <div>
@@ -153,7 +153,7 @@ export default function IntegrationsPage() {
                       <h3 className="text-base font-bold text-[#14090b]">
                         {status.shop_domain || "Aura Living Essentials"}
                       </h3>
-                      <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800">
+                      <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-[#F6E1E5] text-[#620F1E]">
                         Connected
                       </span>
                     </div>
@@ -185,7 +185,7 @@ export default function IntegrationsPage() {
               <div className="bg-white rounded-2xl border border-[#e8e2dc]/90 p-6 shadow-xs flex flex-col justify-between h-full">
                 <div>
                   <div className="flex items-center gap-2 mb-3">
-                    <div className="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center">
+                    <div className="w-8 h-8 rounded-lg bg-[#FBF1F3] text-[#7b1425] flex items-center justify-center">
                       <Plug size={18} />
                     </div>
                     <div>
@@ -199,8 +199,8 @@ export default function IntegrationsPage() {
                   </p>
 
                   {shopifySuccess && (
-                    <div className="mt-3 p-3 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs flex items-center gap-2">
-                      <CheckCircle2 size={16} />
+                    <div className="mt-3 p-3 rounded-lg bg-[#FBF1F3] border border-[#EBC3CB] text-[#620F1E] text-xs flex items-center gap-2">
+                      <CheckCircle2 size={16} className="text-[#7b1425]" />
                       <span>{shopifySuccess}</span>
                     </div>
                   )}
@@ -259,8 +259,8 @@ export default function IntegrationsPage() {
                   </div>
 
                   {error && (
-                    <div className="p-3 rounded-lg bg-rose-50 border border-rose-200 text-rose-700 text-xs flex items-center gap-2 mb-3">
-                      <AlertCircle size={15} />
+                    <div className="p-3 rounded-lg bg-[#FBF1F3] border-l-4 border-l-[#7b1425] border border-[#e8e2dc] text-[#620F1E] text-xs flex items-center gap-2 mb-3">
+                      <AlertCircle size={15} className="text-[#7b1425]" />
                       <span>{error}</span>
                     </div>
                   )}
@@ -347,9 +347,9 @@ export default function IntegrationsPage() {
 
                   {/* Ingestion Result */}
                   {importResult && (
-                    <div className="mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs space-y-1">
-                      <p className="font-bold flex items-center gap-1.5 text-emerald-800">
-                        <CheckCircle2 size={15} />
+                    <div className="mt-4 p-4 rounded-xl bg-[#FBF1F3] border border-[#EBC3CB] text-[#620F1E] text-xs space-y-1">
+                      <p className="font-bold flex items-center gap-1.5 text-[#380911]">
+                        <CheckCircle2 size={15} className="text-[#7b1425]" />
                         <span>Import complete</span>
                       </p>
                       <p>

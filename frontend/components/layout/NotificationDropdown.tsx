@@ -102,11 +102,11 @@ export const NotificationDropdown: React.FC = () => {
   const getCategoryIcon = (category: string) => {
     switch (category) {
       case "order":
-        return <ShoppingBag size={14} className="text-emerald-700" />;
+        return <ShoppingBag size={14} className="text-[#7b1425]" />;
       case "inventory_alert":
-        return <AlertTriangle size={14} className="text-amber-700" />;
+        return <AlertTriangle size={14} className="text-[#620F1E]" />;
       case "ai_insight":
-        return <Sparkles size={14} className="text-purple-700" />;
+        return <Sparkles size={14} className="text-[#A3243A]" />;
       case "gamification":
         return <Award size={14} className="text-[#7b1425]" />;
       default:
@@ -213,7 +213,7 @@ export const NotificationDropdown: React.FC = () => {
           {/* Footer with Live status */}
           <div className="px-4 py-2 border-t border-[#f3ede7] bg-[#faf8f5] flex items-center justify-between text-[10px] text-[#6f6264]">
             <div className="flex items-center gap-1.5">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping" />
+              <span className="w-1.5 h-1.5 rounded-full bg-[#7b1425] animate-ping" />
               <span>Real-Time Live Connected</span>
             </div>
             <Link

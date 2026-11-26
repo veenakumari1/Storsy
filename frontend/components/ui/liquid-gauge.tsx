@@ -689,19 +689,19 @@ export function LiquidGauge({
         aria-hidden="true"
         className={cn(
           "pointer-events-none absolute inset-0 transition-colors duration-300 ease-out",
-          warn ? "bg-red-300 dark:bg-red-900" : "bg-[#f3cfd6] dark:bg-[#7b1425]/40"
+          warn ? "bg-[#F6E1E5]" : "bg-[#FBF1F3]"
         )}
         ref={rimRef}
         style={{ clipPath: flatPolygon(initial, RIM) }}
       />
 
-      {/* The liquid with Storsy burgundy/maroon branding, turning red on warning */}
+      {/* The liquid with Storsy burgundy/maroon branding, turning dark burgundy on warning */}
       <div
         aria-hidden="true"
         className={cn(
           "pointer-events-none absolute inset-0 transition-colors duration-300 ease-out",
           warn
-            ? "bg-red-500 text-white"
+            ? "bg-[#620F1E] text-white"
             : "bg-[#7b1425] text-white"
         )}
         ref={liquidRef}
